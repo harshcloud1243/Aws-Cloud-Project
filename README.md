@@ -129,6 +129,29 @@ Developer → AWS EC2 → Amazon Linux → Nginx Web Server → Web Browser
 - HTML website hosted successfully.
 - Website accessed using Public IPv4 address.
 
+# 🔐 SECURITY GROUP PORT CONFIGURATION
+
+The EC2 Security Group controls incoming network traffic to the Linux server.
+
+Required Ports and Their Uses
+
+Port| Protocol| Purpose
+22| SSH| Used to securely connect to the EC2 Linux instance and manage the server.
+80| HTTP| Used to access the hosted website through a web browser.
+443| HTTPS| Used to access the website securely through encrypted communication using SSL/TLS.
+
+Why Are These Ports Important?
+
+- Port 22 (SSH): Allows administrators to remotely access and manage the Linux server.
+- Port 80 (HTTP): Allows users to access the Nginx-hosted website.
+- Port 443 (HTTPS): Provides secure and encrypted communication between the browser and the web server.
+
+Security Configuration
+
+- SSH (22): Source restricted to My IP.
+- HTTP (80): Allowed for website access.
+- HTTPS (443): Allow when HTTPS/SSL is configured.
+
 📸 PROJECT SCREENSHOTS
 
 <img width="1919" height="1079" alt="Screenshot 2026-12-27 153550" src="https://github.com/user-attachments/assets/f0d57281-f4fc-4c16-ac17-21b5e3c2c1bd" />
